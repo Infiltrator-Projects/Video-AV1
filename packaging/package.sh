@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.."
 umask 022
 readonly repository='Video-AV1' module='video-av1.so'
 readonly directory='/System/Resources/DataTypes/Video'
-readonly package="infiltrator-video-av1"
+readonly package="video-av1"
 readonly common='6c8afb0a16d3aa74ee05d486f06afc63dd8b8ecf'
 profile=${1:?expected profile}
 output=${2:?expected output directory}
