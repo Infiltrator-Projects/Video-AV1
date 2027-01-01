@@ -6,7 +6,7 @@ export LC_ALL=C
 cd "$(dirname "$0")/.."
 readonly pkg=infiltrator-video-av1 version=$(<VERSION)
 readonly directory='/System/Resources/DataTypes/Video'
-readonly target="$directory/sample-video-av1.so"
+readonly target="$directory/video-av1.so"
 portable="dist/${pkg}_${version}_amd64.deb"
 run="dist/video-av1-$version-native-installer.run"
 work=$(mktemp -d)

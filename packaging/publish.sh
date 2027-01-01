@@ -31,7 +31,7 @@ if gh release view "$tag" --json isDraft > /dev/null 2>&1; then
 else
     gh release create "$tag" "dist/$run" "dist/$deb" --target "$GITHUB_SHA" --draft \
         --title "Video-AV1 $version" \
-        --notes 'Sample provider for the Video v1 ABI. Both installers place sample-video-av1.so in /System/Resources/DataTypes/Video. Only synthetic sample data is supported.'
+        --notes 'Both installers put video-av1.so in /System/Resources/DataTypes/Video. The provider ID is video-av1. This version only recognises test records. Real files remain unsupported.'
 fi
 verify draft
 gh release edit "$tag" --draft=false --latest

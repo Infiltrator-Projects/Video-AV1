@@ -3,8 +3,8 @@
 #include <infiltratr/graphics.h>
 
 namespace {
-// Only the test record belongs to this sample. Never claim a real AV1 file.
-constexpr char signature[] = "sample-video-av1\n";
+// Accept only the private test record until the file decoder is implemented.
+constexpr char signature[] = "video-av1\n";
 constexpr size_t prefix = sizeof signature - 1;
 
 int32_t probe(const InfiltratrFileSourceV1 *source)
@@ -88,8 +88,8 @@ constexpr InfiltratrVideoProviderV1 make_table()
     InfiltratrVideoProviderV1 api{};
     api.struct_size = sizeof api;
     api.abi_version = INFILTRATR_VIDEO_PROVIDER_ABI;
-    api.id = "sample-video-av1";
-    api.name = "AV1 sample";
+    api.id = "video-av1";
+    api.name = "AV1";
     api.extensions = "";
     api.probe = probe;
     api.open = open_reader;
